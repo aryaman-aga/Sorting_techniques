@@ -1,6 +1,8 @@
 # Sorting Visualizer
 
-An interactive web application that visualizes sorting algorithms in real-time. Built with vanilla HTML, CSS, and JavaScript.
+Watch six sorting algorithms run step by step in the browser. Built with plain HTML, CSS and JavaScript.
+
+**[Try it live](https://aryaman-aga.github.io/Sorting_techniques/)**
 
 ## Features
 
@@ -44,9 +46,6 @@ An interactive web application that visualizes sorting algorithms in real-time. 
 │   └── visualizer.js   # Animation utilities
 └── README.md
 ```
-
----
-**Created by ME😁**
 
 
 
